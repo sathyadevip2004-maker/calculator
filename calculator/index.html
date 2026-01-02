@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./bootstrap.min.css">
+    <script src="./bootstrap.bundle.js"></script>
+</head>
+<body>
+    <input type="text" id="inp">
+    
+    <div id="div1">
+        <button id="btnc">C</button>
+        <button id="btnm">%</button>
+        <button id="btnde">x</button>
+        <button id="btnd"><i class="fa-solid fa-divide"></i></button>
+    </div>
+    <div id="div2">
+        <button id="btn7">7</button>
+        <button id="btn8">8</button>
+        <button id="btn9">9</button>
+        <button id="btnx">*</button>
+    </div>
+    <div id="div3">
+        <button id="btn4">4</button>
+        <button id="btn5">5</button>
+        <button id="btn6">6</button>
+        <button id="btns">-</button>
+    </div>
+    <div id="div4">
+        <button id="btn1">1</button>
+        <button id="btn2">2</button>
+        <button id="btn3">3</button>
+        <button id="btna">+</button>
+    </div>
+     <div id="div5">
+        <button id="btn0">00</button>
+        <button id="btn01">0</button>
+        <button id="btnp">.</button>
+        <button id="btneq">=</button>
+    </div>
+    
+    <script src="./calc.js"></script>
+
+
+    <style>
+        body{
+           display: flex;
+            background-color: rgb(32, 31, 31);
+        }
+       #inp{
+          width: 450px;
+          height: 80px;
+          background-color: rgb(40, 37, 37);
+          color: white;
+          font-size:xx-large;
+       }
+       #btnc{
+         width: 90px;
+         border-radius: 20px;
+        
+         background-color: rgb(21, 232, 42);
+         color: white;
+         padding: 10px;
+       }
+       #btnm{
+           width: 90px;
+         border-radius: 20px;
+         padding: 10px;
+         
+         background-color: rgb(21, 232, 42);
+         color: white;
+       }
+       #btnde{
+        width: 90px;
+         border-radius: 20px;
+          
+    padding: 10px;
+         background-color: rgb(21, 232, 42);
+         color: white;
+       }
+       #btnd{
+         
+padding: 10px;
+           width: 90px;
+         border-radius: 20px;
+         background-color: rgb(21, 232, 42);
+         color: white;
+       }
+       #btn7{
+         
+            width: 90px;
+         border-radius: 20px;
+         background-color: orangered;
+         color: white;
+         padding: 10px;
+       }
+       #btn8{
+         width: 90px;
+         border-radius: 20px;
+          
+         background-color: orangered;
+         color: white;
+         padding: 10px;
+
+       }
+       #btn9{
+           width: 90px;
+         border-radius: 20px;
+          padding: 10px;
+           
+        
+         background-color: orangered;
+         color: white;
+       }
+       #btnx{
+          width: 90px;
+         border-radius: 20px;
+          padding: 10px;
+           
+         background-color: rgb(21, 232, 42);
+         color: white;
+
+       }
+       #btn4{
+
+         width: 90px;
+         border-radius: 20px;
+          padding: 10px;
+           
+         background-color: orangered;
+         color: white;
+       }
+       #btn5{
+
+         width: 90px;
+         border-radius: 20px;
+          padding: 10px;
+           
+         background-color: orangered;
+         color: white;
+       }
+       #btn6{
+
+           width: 90px;
+         border-radius: 20px;
+          padding: 10px;
+           
+         background-color: orangered;
+         color: white;
+       }
+       #btns{
+
+           width: 90px;
+         border-radius: 20px;
+          padding: 10px;
+           
+         background-color: rgb(21, 232, 42);
+         color: white;
+       }
+       #btn1{
+            width: 90px;
+         border-radius: 20px;
+            
+          padding: 10px;
+         background-color: orangered;
+         color: white;
+       }
+       #btn2{
+             width: 90px;
+         border-radius: 20px;
+             padding: 10px;
+              
+        
+         background-color: orangered;
+         color: white;
+       }
+       #btn3{
+          width: 90px;
+         border-radius: 20px;
+           padding: 10px;
+            
+
+         background-color: orangered;
+         color: white;
+       }
+       #btna{
+
+           width: 90px;
+         border-radius: 20px;
+          padding: 10px;
+           
+         background-color: rgb(21, 232, 42);
+         color: white;
+       }
+       #btn0{
+               width: 90px;
+         border-radius: 20px;
+               padding: 10px;
+         
+         background-color: orangered;
+         color: white;
+       }
+       #btn01{
+
+        width: 90px;
+         border-radius: 20px;
+          padding: 10px;
+           
+         background-color: orangered;
+         color: white;
+       }
+       #btnp{
+           width: 90px;
+         border-radius: 20px;
+           padding: 10px;
+         
+         background-color: orangered;
+         color: white;
+       }
+       #btneq{
+            width: 90px;
+         border-radius: 20px;
+        padding: 10px;
+         
+         background-color: rgb(21, 232, 42);
+         color: white;
+       }
+       #div1{
+        position: absolute;
+        top:85px;
+        padding: 20px;
+       
+       
+        
+        
+       }
+       #div2{
+        position: absolute;
+        top:135px;
+        padding: 20px;
+      
+        
+        
+
+       }
+       #div3{
+        position: absolute;
+        top:185px;
+        padding: 20px;
+       
+        
+
+       }
+       #div4{
+        position: absolute;
+        top:235px;
+        padding: 20px;
+        
+
+       }
+       #div5{
+        position: absolute;
+        top:285px;
+        padding: 20px;
+       
+        
+
+       }
+
+         </style>
+</body>
+</html>
